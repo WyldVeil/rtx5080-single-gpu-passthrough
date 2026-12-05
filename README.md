@@ -303,4 +303,16 @@ docs/
 
 Written up by WyldVeil after solving this the hard way. Shared so the next person
 with a black screen on RTX 50 single-GPU passthrough does not lose a week to it.
-MIT licensed - use it, fork it, improve it.
+
+## Licence
+
+Copyright 2026 WyldVeil (https://github.com/WyldVeil/rtx5080-single-gpu-passthrough).
+
+This guide and its scripts are free for **non-commercial** use under the
+[PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby
+projects, education, charities and other non-commercial organisations may
+use, change and share it, keeping the licence and the copyright notice above
+with every copy. **Any commercial use** - including selling or republishing it,
+or building it into a commercial product - **needs the copyright holder's
+permission**: ask through the GitHub page. The source code is public, but this
+is a non-commercial licence, not an open-source one.
