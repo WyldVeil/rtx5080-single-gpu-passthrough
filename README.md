@@ -87,7 +87,7 @@ Everything reads one config file, `/etc/vfio-passthrough.conf`.
 ### 1. Install the scripts
 
 ```bash
-git clone https://github.com/WyldVeil/rtx5080-single-gpu-passthrough
+git clone https://github.com/AugustineInteractive/rtx5080-single-gpu-passthrough
 cd rtx5080-single-gpu-passthrough
 sudo ./scripts/install.sh
 ```
@@ -301,12 +301,12 @@ docs/
 
 ## Credits
 
-Written up by WyldVeil after solving this the hard way. Shared so the next person
+Written up by Augustine Interactive after solving this the hard way. Shared so the next person
 with a black screen on RTX 50 single-GPU passthrough does not lose a week to it.
 
 ## Licence
 
-Copyright 2026 WyldVeil (https://github.com/WyldVeil/rtx5080-single-gpu-passthrough).
+Copyright 2026 Augustine Interactive (https://github.com/AugustineInteractive/rtx5080-single-gpu-passthrough).
 
 This guide and its scripts are free for **non-commercial** use under the
 [PolyForm Noncommercial License 1.0.0](LICENSE): personal use, study, hobby
